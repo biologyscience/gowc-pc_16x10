@@ -9,6 +9,7 @@ This fork would only deal with the stuff mentioned below:
 | Output and presentation | The game could use the PS3-configured 4:3 aspect and the actual PC client aspect in its output/projection path. D3D12 presented the game across the client area. | The game output is kept at 16:9. The 16:9 mode fits that image with black bars as needed; Fill fits a gameplay image adapted to the client aspect. The PC overlay remains separately fitted to 16:9. |
 | Fixed content | Movies and PC button prompts had horizontal-only compensation for wide windows. | Movie geometry and prompt mapping compensate on the appropriate axis, avoiding the prior aspect mismatch on narrower/taller displays. |
 | Cutscenes | Unskippable, atleast for the regular builds | Supports holding Cross to skip. |
+| Discord RPC | No | Yes |
 
 The 16:9 option remains the uniform 16:9 presentation. The key framing change is that Fill no longer treats a narrower-than-16:9 client as if it were 16:9: it expands the vertical view instead of cropping the sides or zooming into the scene.
 
@@ -53,4 +54,4 @@ The 16:9 option remains the uniform 16:9 presentation. The key framing change is
 
 ---
 
-> #### Vibed ? Yes.
+> #### Vibed? Yes.

@@ -265,7 +265,7 @@ std::string activity_payload(int game) {
                     {"large_text", name}
                 }},
                 {"buttons", nlohmann::json::array({
-                    nlohmann::json{{"label", "GitHub"}, {"url", "https://github.com/Supermedo/gowc-pc"}}
+                    nlohmann::json{{"label", "GitHub"}, {"url", "https://github.com/biologyscience/gowc-pc_16x10"}}
                 })}
             }}
         }},
